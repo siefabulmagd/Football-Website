@@ -1,0 +1,182 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #191717;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* Header Section */
+.player-hero-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #191717;
+    border-bottom: 1px solid #333;
+}
+
+.player-hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin: 0 0 10px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 40px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* Search Bar */
+.search-container {
+    margin: 0 auto 30px;
+    display: flex;
+    max-width: 650px;
+    background: #fff;
+    border-radius: 60px;
+    padding: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px 30px;
+    color: #000;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.search-container button {
+    background: #e94560;
+    color: #fff;
+    border: none;
+    padding: 0 45px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.search-container button:hover {
+    background: #c23552;
+}
+
+/* Leagues Icons */
+#leagues-scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+#leagues-scroll img {
+    height: 35px;
+    filter: grayscale(100%) brightness(200%);
+    opacity: 0.5;
+    transition: 0.4s;
+}
+
+#leagues-scroll img:hover {
+    filter: none;
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* Spinner & Animations */
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid rgba(233, 69, 96, 0.1);
+    border-top: 6px solid #e94560;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes cardEntry {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Player Card */
+.player-row {
+    display: flex;
+    background: #222;
+    border-radius: 24px;
+    overflow: hidden;
+    margin: 50px auto;
+    width: 90%;
+    max-width: 1100px;
+    border: 1px solid #333;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    animation: cardEntry 0.7s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+}
+
+.player-img-container {
+    width: 45%;
+    background: #111;
+}
+
+.player-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.player-info {
+    padding: 60px;
+    flex: 1;
+    background: linear-gradient(135deg, #222 0%, #1a1a1a 100%);
+}
+
+.player-info h2 {
+    font-size: 3.5rem;
+    margin: 0 0 15px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.stats-grid {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 35px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.stat-item b {
+    font-size: 2.8rem;
+    display: block;
+    color: #e94560;
+}
+
+.stat-item span {
+    color: #666;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.career-info p {
+    color: #bbb;
+    font-size: 1rem;
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.career-info strong {
+    color: #fff;
+    margin-right: 10px;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Football Hub - Home</title>
+</head>
+<body>
+    <div class="main-container" id="main-container">
+        <img src="worldcup.png" class="wel-image" alt="World Image" id="wel-image">
+        <h3 id="h11"><pre> Day   Hours  Minutes  seconds</pre></h3>
+        <div class="digital-countdown" id="digital-countdown">
+            <span id="days">00</span>:
+            <span id="hours">00</span>:
+            <span id="minutes">00</span>:
+            <span id="seconds">00</span>
+        </div>
+        <h3 id="h12">Countdown to Glory!</h3>
+        <div id="leagues-scroll">
+            <a href="new/news.html">
+    <img src="news_logo.png" alt="news" style="cursor:pointer;">
+</a>
+            <a href="all_matchs/tournaments.html"><img src="categories_logo.png" alt="news"></a>
+            <a href="player_search/players page.html"><img src="search.png" alt="news"></a>
+        </div>
+    </div> 
+
+    <div class="matches-container">
+        <!--1-->
+        <div class="match-card">
+            <div class="image-box">
+                <img id="Liverpool_City" src="Liverpool_vs_Man City.png" alt="Match Image" style="cursor:pointer;"> 
+            </div>
+            <div class="card-content">
+                <h3>Liverpool vs Man City</h3>
+                <p>Premier League • 20:00 PM</p>
+                <button class="btn-details" onclick="goToMatch('liv_mc')">More Details</button>
+            </div>
+        </div>
+<!--2-->
+        <div class="match-card">
+            <div class="image-box">
+                <img id="Barcelona_Madrid" src="Real Madrid_vs_Barcelona.png" alt="Match Image" style="cursor:pointer;"> 
+            </div>
+            <div class="card-content">
+                <h3>Real Madrid vs Barcelona</h3>
+                <p>La Liga • 22:00 PM</p>
+                <button class="btn-details" onclick="goToMatch('bar_rma')">More Details</button>
+            </div>
+        </div>
+        <!--3-->
+        <div class="match-card">
+    <div class="image-box">
+        <img id="Ahly_Zamalek" src="ahly.jpg" alt="Match Image" style="cursor:pointer;"> 
+    </div>
+    <div class="card-content">
+        <h3>Al Ahly vs Zamalek</h3>
+        <p>Egyptian League • 18:00 PM</p>
+        <button class="btn-details" onclick="goToMatch('ahly_zamalek')">More Details</button>
+    </div>
+</div>
+
+    <!--4-->
+    <div class="match-card">
+    <div class="image-box">
+        <img id="Hilal_Ittihad" src="hilal.webp" alt="Match Image" style="cursor:pointer;"> 
+    </div>
+    <div class="card-content">
+        <h3>Al Hilal vs Al Ittihad</h3>
+        <p>Saudi Pro League • 20:00 PM</p>
+        <button class="btn-details" onclick="goToMatch('hilal_ittihad')">More Details</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

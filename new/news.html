@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Football News Hub</title>
+    <link rel="stylesheet" href="news_styles.css">
+</head>
+<body>
+    <header id="main-header">
+        <h2 id="header-title">⚽ Football News</h2>
+        <nav id="newsbar">
+            <button onclick="filterNews('all', this)" class="active">All</button>
+            <button onclick="filterNews('match', this)">Matches</button>
+            <button onclick="filterNews('player', this)">Players</button>
+            <button onclick="filterNews('team', this)">Teams</button>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h1 id="title-for-newsbar">Trending News</h1>
+        <div class="newsboard" id="newsboard"></div>
+    </div>
+
+    <script src="news_script.js"></script>
+</body>
+</html>

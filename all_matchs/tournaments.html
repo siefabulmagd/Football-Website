@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Tournaments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <h2 id="header-title">🏆 Football Tournaments</h2>
+        <nav id="tournamentbar">
+            <button id="all-button" class="active">All</button>
+            <button id="champions-button">Champions League</button>
+            <button id="league-button">Leagues</button>
+            <button id="cup-button">Cups</button>
+            <button id="international-button">International</button>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <h1 id="title-for-tournamentbar">All Tournaments</h1>
+        <div class="tournament-board" id="tournamentBoard"></div>
+    </div>
+
+    <!-- Tournament Details Modal -->
+    <div id="tournamentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Match Center</title>
+    <link rel="stylesheet" href="style_sbagh.css">
+</head>
+<body>
+<main class="main-container">
+    <header class="match-header">
+        <div class="team-info">
+            <img id="home-logo" src="" class="team-logo" alt="Home Team" style="cursor: pointer;">
+            <h2 id="home-name">Loading...</h2>
+            <div class="goal-scorers" id="home-scorers"></div>
+        </div>
+
+        <div class="score-center">
+            <div class="score" id="match-score">0 - 0</div>
+            <p class="match-status" id="match-status">Full Time</p>
+            <div class="countdown">
+                <span id="days">00</span>d : <span id="hours">00</span>h :
+                <span id="minutes">00</span>m : <span id="seconds">00</span>s
+            </div>
+        </div>
+
+        <div class="team-info">
+            <img id="away-logo" src="" class="team-logo" alt="Away Team" style="cursor: pointer;">
+            <h2 id="away-name">Loading...</h2>
+            <div class="goal-scorers" id="away-scorers"></div>
+        </div>
+    </header>
+
+    <nav class="tabs">
+        <button id="tab-facts" onclick="toggleSection('facts')">Facts</button>
+        <button id="tab-lineup" class="active" onclick="toggleSection('lineup')">Lineup</button>
+        <button id="tab-highlights" onclick="toggleSection('highlights')">Highlights</button>
+    </nav>
+
+    <section class="content-body">
+        <div id="section-highlights" class="display-section" style="display:none;">
+            <h2>Match Highlights</h2>
+            <div class="video-container">
+                <iframe id="match-video" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div id="section-facts" class="display-section" style="display:none;">
+            <div class="event-timeline" id="timeline-events"></div>
+        </div>
+        <div id="section-lineup" class="display-section">
+            <div class="squad-grid">
+                <div class="squad-column">
+                    <h3 id="lineup-home-title">Home Team</h3>
+                    <ul id="home-lineup-list"></ul>
+                </div>
+                <div class="squad-column">
+                    <h3 id="lineup-away-title">Away Team</h3>
+                    <ul id="away-lineup-list"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<script src="script_sabagh.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+:root {
+    --primary-color: #4CAF50;
+    --bg-dark: #050505;
+    --card-bg: #121212;
+    --text-main: #ffffff;
+    --text-muted: #888888;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 850px;
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    overflow: hidden;
+}
+
+
+.match-header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    background: linear-gradient(180deg, #1a1a1a 0%, #121212 100%);
+}
+
+.team-info {
+     text-align: center; 
+    }
+
+.team-logo {
+     width: 80px;
+      height: 80px;
+       object-fit: contain; 
+    }
+
+.score { 
+    font-size: 48px;
+     font-weight: 900; 
+}
+
+
+.tabs { 
+    display: flex;
+     border-bottom: 1px solid #222; 
+}
+
+.tabs button {
+    flex: 1; padding: 20px;
+     background: none; 
+     border: none;
+    color: #666; 
+    font-weight: bold;
+     cursor: pointer;
+     transition: 0.3s;
+}
+
+.tabs button.active {
+     color: var(--primary-color); 
+     border-bottom: 3px solid var(--primary-color);
+     }
+
+
+.highlights-content { 
+    padding: 30px 20px;
+     text-align: center; 
+}
+
+.highlights-content h2 {
+     color: var(--primary-color);
+      margin-bottom: 20px;
+     }
+     
+.video-caption {
+     margin-top: 20px; color: #aaa; 
+    }
+
+.squad-grid {
+     display: flex;
+      justify-content: space-around; 
+      padding: 40px 20px; 
+    }
+.squad-column ul { 
+    list-style: none;
+     padding: 0;
+     }
+.squad-column li {
+     margin: 8px 0;
+     }
+
+
+.event-timeline {
+     padding: 40px 20px;
+     }
+.event { 
+        display: grid;
+        grid-template-columns: 1fr 60px 1fr;
+        align-items: center;
+        margin-bottom: 25px;
+     }
+.time-marker { 
+        width: 40px;
+        height: 40px;
+        background: #2a2a2a;
+        border-radius: 50%; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+            font-weight: bold; 
+}
+
+
+.card { width: 12px; height: 18px; display: inline-block; border-radius: 2px; margin-left: 8px; }
+.red { background: #e74c3c; }
+.yellow { background: #f1c40f; }
+.sub-in { color: #2ecc71; }
+.sub-out { color: #e74c3c; font-size: 12px; }
+
+.display-section { animation: fadeIn 0.4s ease-in-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+.video-container {
+    position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px;
+}
+.video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
